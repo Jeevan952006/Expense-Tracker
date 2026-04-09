@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>💰 Expense Tracker</h1>
+        <p>Track your daily spending smartly</p>
+    </header>
+
+    <div class="card">
+
+        <h2>Add Expense</h2>
+
+        <div class="form">
+            <input type="text" id="title" placeholder="Expense Title">
+            <input type="number" id="amount" placeholder="Amount">
+            <input type="text" id="category" placeholder="Category">
+            <button onclick="addExpense()">+ Add Expense</button>
+        </div>
+
+    </div>
+
+    <div class="summary">
+        <div class="box">
+            <h3>Total</h3>
+            <p id="totalAmount">₹0</p>
+        </div>
+
+        <div class="box">
+            <h3>Expenses</h3>
+            <p id="totalCount">0</p>
+        </div>
+    </div>
+
+    <div class="card">
+
+        <h2>Expense List</h2>
+        <ul id="expenseList"></ul>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
